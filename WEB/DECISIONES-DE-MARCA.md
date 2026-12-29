@@ -95,3 +95,17 @@ La redacción final de cada servicio y sus versiones en inglés quedan pendiente
 ## 8. Criterio de actualización
 
 Actualizar este documento cuando una decisión sea confirmada explícitamente. Mantener las propuestas en exploración en la sección de pendientes o identificarlas como tales; no convertirlas en decisiones aprobadas sin confirmación.
+
+
+## 9. Experiencia visual y portada — decisiones confirmadas
+
+- La web tendrá una estética editorial, contemporánea y cálida, con dinamismo visual moderado.
+- Se combinarán fotografías reales y renders arquitectónicos.
+- La portada presentará tres escenas relacionadas con la frase principal:
+  1. **Diseñamos espacios.** Imágenes de planos, dibujo y diseño arquitectónico.
+  2. **Coordinamos ideas.** Imágenes de reuniones, coordinación y trabajo interdisciplinario.
+  3. **Construimos proyectos.** Imágenes de obra, dirección y ejecución.
+- La portada cambiará de escena automáticamente y tendrá controles manuales para avanzar o retroceder.
+- Se prefieren transiciones suaves entre imágenes; los textos permanecerán estables y legibles.
+- El resto de la web podrá incorporar carruseles y galerías, evitando animaciones excesivas ligadas al desplazamiento de la página.
+- La ubicación institucional se mostrará de forma breve como **Buenos Aires, Argentina**, sin detallar en la web las limitaciones geográficas de cada servicio.
